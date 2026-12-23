@@ -1,0 +1,31 @@
+.box {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin: 80px auto 0;
+  padding: 48px 24px;
+  max-width: 460px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  text-align: center;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+  border-radius: 18px;
+  color: var(--brand-600);
+  background: var(--brand-100);
+}
+
+.box h1 {
+  font-size: 20px;
+}
+
+.box p {
+  color: var(--text-muted);
+}

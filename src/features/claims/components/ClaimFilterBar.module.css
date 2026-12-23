@@ -1,0 +1,149 @@
+.card {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rowBottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.rowBottom > .field:first-child {
+  flex: 0 0 220px;
+}
+
+.rowBottom > .grow {
+  flex: 1 1 280px;
+}
+
+.rowBottom > .actions {
+  flex: 0 0 auto;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.field > span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.select,
+.input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-muted);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.select:focus-within,
+.input:focus-within {
+  border-color: var(--brand-500);
+  box-shadow: 0 0 0 4px rgb(139 92 214 / 12%);
+}
+
+.select select {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  appearance: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.select :global(svg) {
+  pointer-events: none;
+}
+
+.input input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+}
+
+.input input::placeholder {
+  color: var(--text-faint);
+}
+
+.grow {
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.primary,
+.success {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--brand-600), #4a1f8a);
+  box-shadow: 0 6px 16px rgb(91 44 160 / 28%);
+}
+
+.success {
+  background: linear-gradient(135deg, #14a374, #0e7a57);
+  box-shadow: 0 6px 16px rgb(19 148 107 / 26%);
+}
+
+.primary:hover,
+.success:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+@media (max-width: 1000px) {
+  .row,
+  .rowBottom {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}

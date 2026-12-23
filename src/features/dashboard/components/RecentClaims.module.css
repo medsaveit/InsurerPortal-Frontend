@@ -1,0 +1,76 @@
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.table td {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table tbody tr:hover {
+  background: var(--brand-50);
+}
+
+.right {
+  text-align: right !important;
+}
+
+.mono {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 13px;
+  color: var(--brand-700);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.pill {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.settled {
+  color: #0b7a3b;
+  background: #e2f6ea;
+}
+
+.pending {
+  color: #b36200;
+  background: #fff0d9;
+}
+
+.query {
+  color: var(--brand-700);
+  background: var(--brand-100);
+}
+
+.rejected {
+  color: #b02a37;
+  background: #fde8ea;
+}

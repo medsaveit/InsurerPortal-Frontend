@@ -1,0 +1,71 @@
+.legend {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legend i,
+.donutLegend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.axis {
+  font-size: 11.5px;
+  fill: var(--text-faint);
+}
+
+.donutWrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.donut {
+  width: 170px;
+  height: 170px;
+}
+
+.donutValue {
+  font-size: 20px;
+  font-weight: 700;
+  fill: var(--text);
+}
+
+.donutLegend {
+  display: grid;
+  gap: 12px;
+  min-width: 160px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.donutLegend li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.donutLegend span {
+  flex: 1;
+  color: var(--text-muted);
+}

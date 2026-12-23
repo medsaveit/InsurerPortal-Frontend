@@ -1,0 +1,232 @@
+.card {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rowBottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.rowBottom > .field:first-child {
+  flex: 0 0 220px;
+}
+
+.rowBottom > .grow {
+  flex: 1 1 280px;
+}
+
+.rowBottom > .actions {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.dateField {
+  flex: 0 0 200px;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+
+.field.error .select,
+.field.error .input {
+  border-color: #dc2626;
+  border-width: 1.5px;
+}
+
+.placeholder {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  visibility: hidden;
+  height: 0;
+}
+
+.field > span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.select,
+.input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.select:hover,
+.input:hover {
+  border-color: #c9c9d4;
+  background: #fafbfc;
+}
+
+.select:focus-within,
+.input:focus-within {
+  border-color: var(--brand-500);
+  background: #f7f4ff;
+  box-shadow: 0 0 0 4px rgb(139 92 214 / 15%), 0 2px 8px rgb(139 92 214 / 10%);
+}
+
+.select select {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  appearance: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.select select option {
+  padding: 10px 12px;
+  background: #fff;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 400;
+  border-bottom: 1px solid #f1f2f6;
+}
+
+.select select option:hover {
+  background: var(--brand-100);
+  color: var(--brand-600);
+}
+
+.select select option:checked {
+  background: linear-gradient(var(--brand-100), var(--brand-100));
+  color: var(--text);
+  font-weight: 500;
+}
+
+.select svg {
+  pointer-events: none;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.select:focus-within svg {
+  color: var(--brand-500);
+}
+
+.placeholder select {
+  color: var(--text-faint);
+  font-weight: 400;
+}
+
+.placeholder svg {
+  color: var(--text-faint);
+}
+
+.input input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.input input::placeholder {
+  color: var(--text-faint);
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.grow {
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.primary,
+.success {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--brand-600), #4a1f8a);
+  box-shadow: 0 6px 16px rgb(91 44 160 / 28%);
+}
+
+.success {
+  background: linear-gradient(135deg, #14a374, #0e7a57);
+  box-shadow: 0 6px 16px rgb(19 148 107 / 26%);
+}
+
+.primary:hover,
+.success:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.error .select,
+.error .input {
+  border-color: #b42535;
+}
+
+@media (max-width: 1000px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .dateField {
+    flex-basis: 100%;
+  }
+
+  .rowBottom > .actions {
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}
