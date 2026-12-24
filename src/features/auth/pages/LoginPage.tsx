@@ -6,7 +6,7 @@ import { LicCustomerLoginForm } from '../components/LicCustomerLoginForm'
 import { LicHoLoginForm } from '../components/LicHoLoginForm'
 import { MpPowerLoginForm } from '../components/MpPowerLoginForm'
 import { PortalLoginForm } from '../components/PortalLoginForm'
-import type { LoginSuccessOptions } from '../types'
+import type { LoginSuccessOptions } from '@/core/models/auth/types'
 import styles from './LoginPage.module.css'
 
 type TabKey = 'insurer' | 'agent' | 'lic-ho' | 'lic-customer' | 'mp-power'

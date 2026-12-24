@@ -5,8 +5,8 @@
  */
 
 import { endpoints, http, type ApiSuccess } from '@/core/api'
-import type { PreAuthBranchOfficesResponse, PreAuthFiltersResponse } from '@/features/claims/types/preAuth'
-import type { ClaimMisApiResponse, ClaimMisSearchRequest } from '@/features/claims/types/claimMis'
+import type { PreAuthBranchOfficesResponse, PreAuthFiltersResponse } from '@/core/models/claims/preAuth'
+import type { ClaimMisApiResponse, ClaimMisSearchRequest } from '@/core/models/claims/claimMis'
 
 /** Fetch initial filter options (companies, regional offices, branch offices). Server-authoritative profile. */
 export async function getClaimMisFilters() {

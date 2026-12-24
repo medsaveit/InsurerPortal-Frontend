@@ -10,7 +10,7 @@ import type {
   PreAuthFiltersResponse,
   PreAuthSearchRequest,
   PreAuthSearchResponse,
-} from '@/features/claims/types/preAuth'
+} from '@/core/models/claims/preAuth'
 
 /**
  * Fetch initial filter options (companies, regional offices, branch offices).

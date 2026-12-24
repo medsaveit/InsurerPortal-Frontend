@@ -1,5 +1,5 @@
 import { Icon } from '@/core/components/ui'
-import type { Kpi } from '../types'
+import type { Kpi } from '@/core/models/dashboard/types'
 import styles from './StatCard.module.css'
 
 export function StatCard({ kpi }: { kpi: Kpi }) {

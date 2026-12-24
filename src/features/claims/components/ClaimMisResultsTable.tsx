@@ -5,7 +5,7 @@
  */
 
 import { Icon } from '@/core/components/ui'
-import type { ClaimMisSearchResponse } from '../types/claimMis'
+import type { ClaimMisSearchResponse } from '@/core/models/claims/claimMis'
 import { resolveClaimMisTable } from './claimMisColumns'
 import styles from './ClaimMisResultsTable.module.css'
 

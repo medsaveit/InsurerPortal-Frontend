@@ -5,7 +5,7 @@
  */
 
 import { Icon } from '@/core/components/ui'
-import type { PreAuthRecordItem } from '../types/preAuth'
+import type { PreAuthRecordItem } from '@/core/models/claims/preAuth'
 import styles from './PreAuthTable.module.css'
 
 const currency = new Intl.NumberFormat('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })

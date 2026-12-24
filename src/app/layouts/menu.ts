@@ -26,6 +26,7 @@ export const menu: MenuSection[] = [
       // { kind: 'link', label: 'Policy Enrollment', icon: 'policy', path: '/policies/enrollment-status' },
       //{ kind: 'link', label: 'Pre-Auth Status', icon: 'claim', path: '/pre-auth/status' },
       //{ kind: 'link', label: 'Claims MIS', icon: 'mis', path: '/claims/mis' },
+      //{ kind: 'link', label: 'Claims Audit', icon: 'audit', path: '/claims/audit' },
       // { kind: 'link', label: 'Network Hospitals', icon: 'hospital', path: '/hospitals' },
     ],
   },

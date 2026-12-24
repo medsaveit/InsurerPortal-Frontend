@@ -5,8 +5,8 @@
  */
 
 import { useCallback, useState } from 'react'
-import type { PreAuthFiltersResponse } from '../types/preAuth'
-import { CLAIM_MIS_CLAIM_TYPE, CLAIM_MIS_REPORT_TYPE, type ClaimMisClaimType, type ClaimMisReportType, type ClaimMisSearchRequest } from '../types/claimMis'
+import type { PreAuthFiltersResponse } from '@/core/models/claims/preAuth'
+import { CLAIM_MIS_CLAIM_TYPE, CLAIM_MIS_REPORT_TYPE, type ClaimMisClaimType, type ClaimMisReportType, type ClaimMisSearchRequest } from '@/core/models/claims/claimMis'
 
 export interface ClaimMisSearchState {
   companyCode: string

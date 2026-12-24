@@ -1,0 +1,152 @@
+.card {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  height: 44px;
+  flex: 0 0 auto;
+}
+
+.radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.radio input {
+  accent-color: var(--brand-600);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  min-width: 260px;
+  flex: 1 1 280px;
+}
+
+.input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.input:hover {
+  border-color: #c9c9d4;
+  background: #fafbfc;
+}
+
+.input:focus-within {
+  border-color: var(--brand-500);
+  background: #f7f4ff;
+  box-shadow: 0 0 0 4px rgb(139 92 214 / 15%), 0 2px 8px rgb(139 92 214 / 10%);
+}
+
+.input input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.input input::placeholder {
+  color: var(--text-faint);
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.field.error .input {
+  border-color: #b42535;
+}
+
+.errorText {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #b42535;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+  background: linear-gradient(135deg, var(--brand-600), #4a1f8a);
+  box-shadow: 0 6px 16px rgb(91 44 160 / 28%);
+  transition: transform 0.15s, box-shadow 0.2s, filter 0.2s;
+}
+
+.primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 760px) {
+  .row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .field {
+    min-width: 0;
+  }
+
+  .actions {
+    justify-content: flex-end;
+  }
+}

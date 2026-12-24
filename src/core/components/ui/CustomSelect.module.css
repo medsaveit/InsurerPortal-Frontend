@@ -31,7 +31,9 @@
 }
 
 .trigger:disabled {
-  opacity: 0.6;
+  background: #f4f4f7;
+  border-color: var(--border);
+  color: var(--text-faint);
   cursor: not-allowed;
 }
 
@@ -69,6 +71,10 @@
 
 .trigger.open .iconWrap {
   transform: rotate(180deg);
+}
+
+.trigger:disabled .iconWrap {
+  color: var(--text-faint);
 }
 
 .checkIconWrap {
@@ -145,7 +151,6 @@
 }
 
 .disabled {
-  opacity: 0.6;
   pointer-events: none;
 }
 

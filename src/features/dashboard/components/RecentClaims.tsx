@@ -1,4 +1,4 @@
-import type { RecentClaim } from '../types'
+import type { RecentClaim } from '@/core/models/dashboard/types'
 import styles from './RecentClaims.module.css'
 
 const inr = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 })

@@ -1,4 +1,4 @@
-import type { StatusSlice } from '../types'
+import type { StatusSlice } from '@/core/models/dashboard/types'
 import styles from './Charts.module.css'
 
 const radius = 62

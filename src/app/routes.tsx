@@ -1,7 +1,7 @@
 import { createBrowserRouter, Navigate } from 'react-router'
 import { ChangePasswordPage } from '@/features/account'
 import { LoginPage } from '@/features/auth'
-import { ClaimMisPage, PreAuthStatusPage } from '@/features/claims'
+import { ClaimAuditPage, ClaimMisPage, PreAuthStatusPage } from '@/features/claims'
 import { DashboardPage } from '@/features/dashboard'
 import { MainLayout } from '@/app/layouts/MainLayout'
 import { ComingSoon } from '@/app/ComingSoon'
@@ -21,6 +21,7 @@ export const router = createBrowserRouter([
           { path: '/dashboard', element: <DashboardPage /> },
           { path: '/pre-auth/status', element: <PreAuthStatusPage /> },
           { path: '/claims/mis', element: <ClaimMisPage /> },
+          { path: '/claims/audit', element: <ClaimAuditPage /> },
           { path: '*', element: <ComingSoon /> },
         ],
       },

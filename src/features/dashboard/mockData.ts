@@ -1,4 +1,4 @@
-import type { Kpi, MonthlyPoint, RecentClaim, StatusSlice } from './types'
+import type { Kpi, MonthlyPoint, RecentClaim, StatusSlice } from '@/core/models/dashboard/types'
 
 export const dummyKpis: Kpi[] = [
   { label: 'Total Claims', value: '12,480', change: 8.2, icon: 'claim', tone: 'blue' },

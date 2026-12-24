@@ -5,7 +5,7 @@
  */
 
 import { useCallback, useState } from 'react'
-import type { PreAuthFiltersResponse, PreAuthSearchRequest } from '../types/preAuth'
+import type { PreAuthFiltersResponse, PreAuthSearchRequest } from '@/core/models/claims/preAuth'
 
 export interface PreAuthSearchState {
   fromDate: string

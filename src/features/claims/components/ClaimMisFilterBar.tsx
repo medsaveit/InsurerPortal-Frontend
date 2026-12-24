@@ -6,9 +6,9 @@
 
 import type { FormEvent } from 'react'
 import { CustomSelect, Icon } from '@/core/components/ui'
-import type { PreAuthFiltersResponse } from '../types/preAuth'
-import { CLAIM_MIS_CLAIM_TYPE, CLAIM_MIS_REPORT_TYPE, type ClaimMisClaimType, type ClaimMisReportType } from '../types/claimMis'
-import type { ClaimMisSearchState } from '../hooks/useClaimMisSearch'
+import type { PreAuthFiltersResponse } from '@/core/models/claims/preAuth'
+import { CLAIM_MIS_CLAIM_TYPE, CLAIM_MIS_REPORT_TYPE, type ClaimMisClaimType, type ClaimMisReportType } from '@/core/models/claims/claimMis'
+import type { ClaimMisSearchState } from '@/core/hooks/claims/useClaimMisSearch'
 import styles from './ClaimMisFilterBar.module.css'
 
 const REPORT_TYPE_OPTIONS: { value: ClaimMisReportType; label: string }[] = [

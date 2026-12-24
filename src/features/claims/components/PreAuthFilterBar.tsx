@@ -6,8 +6,8 @@
 
 import type { FormEvent } from 'react'
 import { CustomSelect, Icon } from '@/core/components/ui'
-import type { PreAuthFiltersResponse } from '../types/preAuth'
-import type { PreAuthSearchState } from '../hooks/usePreAuthSearch'
+import type { PreAuthFiltersResponse } from '@/core/models/claims/preAuth'
+import type { PreAuthSearchState } from '@/core/hooks/claims/usePreAuthSearch'
 import styles from './PreAuthFilterBar.module.css'
 
 interface PreAuthFilterBarProps {

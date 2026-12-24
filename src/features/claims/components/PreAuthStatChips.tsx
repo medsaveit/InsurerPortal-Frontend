@@ -1,5 +1,5 @@
 import { Icon, type IconName } from '@/core/components/ui'
-import type { PreAuthRecordItem } from '../types/preAuth'
+import type { PreAuthRecordItem } from '@/core/models/claims/preAuth'
 import styles from './PreAuthStatChips.module.css'
 
 type Chip = {

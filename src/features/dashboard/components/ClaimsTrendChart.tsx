@@ -1,4 +1,4 @@
-import type { MonthlyPoint } from '../types'
+import type { MonthlyPoint } from '@/core/models/dashboard/types'
 import styles from './Charts.module.css'
 
 const width = 620

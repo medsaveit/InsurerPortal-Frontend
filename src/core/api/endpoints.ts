@@ -24,6 +24,7 @@ export const CLAIMS_PRE_AUTH_FILTERS = `${API_BASE}/claims/pre-auth/filters`
 export const CLAIMS_PRE_AUTH_BRANCH_OFFICES = `${API_BASE}/claims/pre-auth/branch-offices`
 export const CLAIMS_PRE_AUTH_SEARCH = `${API_BASE}/claims/pre-auth/search`
 export const CLAIMS_PRE_AUTH_EXPORT = `${API_BASE}/claims/pre-auth/export`
+export const CLAIMS_AUDIT_SEARCH = `${API_BASE}/claims/pre-auth/audit/search`
 
 // Claims MIS endpoints
 export const CLAIMS_MIS_FILTERS = `${API_BASE}/claims/mis/filters`

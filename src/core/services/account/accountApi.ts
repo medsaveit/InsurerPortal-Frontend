@@ -1,5 +1,5 @@
 import { endpoints, http } from '@/core/api'
-import type { ChangePasswordInput } from '@/features/account/types'
+import type { ChangePasswordInput } from '@/core/models/account/types'
 
 export async function changePassword(input: ChangePasswordInput) {
   await http.post(endpoints.account.changePassword, {

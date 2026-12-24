@@ -10,7 +10,7 @@ import type {
   MpPowerOtpVerifyInput,
   PortalLoginInput,
   PortalLoginResponse,
-} from '@/features/auth/types'
+} from '@/core/models/auth/types'
 
 export async function loginInsurer({ loginId, password }: PortalLoginInput) {
   const response = await http.post<ApiSuccess<PortalLoginResponse>>(endpoints.auth.insurerLogin, {

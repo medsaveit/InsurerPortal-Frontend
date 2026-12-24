@@ -3,7 +3,7 @@ import { ApiError } from '@/core/api'
 import { useAuth } from '@/core/auth'
 import { Icon } from '@/core/components/ui'
 import { loginMpPower, resendMpPowerOtp, toPortal, verifyMpPowerOtp } from '@/core/services/auth'
-import type { LoginSuccessOptions } from '../types'
+import type { LoginSuccessOptions } from '@/core/models/auth/types'
 import styles from './LoginForm.module.css'
 
 type LoginFieldErrors = Partial<Record<'loginId' | 'password' | 'companyCode', string>>

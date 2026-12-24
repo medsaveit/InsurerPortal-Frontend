@@ -4,7 +4,7 @@
  * a report's columns never requires touching table markup - only this config.
  */
 
-import type { ClaimMisSearchResponse } from '../types/claimMis'
+import type { ClaimMisSearchResponse } from '@/core/models/claims/claimMis'
 
 export interface ColumnDef {
   key: string
